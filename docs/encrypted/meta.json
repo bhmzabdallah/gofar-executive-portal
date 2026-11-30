@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "kdf": "PBKDF2-HMAC-SHA256",
+  "hash": "SHA-256",
+  "iterations": 600000,
+  "saltB64": "L29lDu8xKEzBpnH9/HDDAA==",
+  "saltTag": "f277fb38b52d",
+  "cipher": "AES-256-GCM",
+  "manifestFile": "manifest.bin",
+  "manifestIvB64": "xAGGE3XE8aHz4hTT",
+  "stage1Count": 74,
+  "totalChunks": 150
+}
